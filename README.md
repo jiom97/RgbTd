@@ -4,9 +4,11 @@
 
 > 非官方致敬作品，玩法与界面风格参考《极简塔防》，与原作无关联。本仓库只发布游戏成品与说明，不包含参考游戏的原版素材。
 
+![中文选关](screenshots/v12_01_level_select_zh.png)
+
 ## 下载 Windows 版
 
-- 前往本仓库的 **Releases** 页面，下载 `RgbTd_v12_win64_2026-12-26.zip`（约 35.22 MB，上传后可见）。
+- 前往本仓库的 **Releases** 页面，下载 `RgbTd_v12_win64_2026-12-26.zip`（约 35.22 MB）。
 - 解压后双击 `RgbTd.exe` 即可运行，无需安装。
 - 当前版本为 Windows x64，未加密；欢迎通过 Issues 反馈问题与建议。
 
@@ -34,6 +36,13 @@
 | Z / X / C | 滤镜大招 |
 | F1–F4 | 辅助工具 |
 | Esc | 暂停菜单 |
+
+## 截图
+
+| English | 日本語 | 中文 |
+|---|---|---|
+| ![English level select](screenshots/v12_02_level_select_en.png) | ![日本語 レベル選択](screenshots/v12_03_level_select_ja.png) | ![中文选关](screenshots/v12_01_level_select_zh.png) |
+| ![English battle](screenshots/v12_09_battle_main_en.png) | ![日本語 バトル](screenshots/v12_10_battle_main_ja.png) | ![中文战斗](screenshots/v12_08_battle_main_zh.png) |
 
 ## 文件校验
 
