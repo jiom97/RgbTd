@@ -6,11 +6,22 @@
 
 ![中文选关](screenshots/v12_01_level_select_zh.png)
 
-## 下载 Windows 版
+## 下载 Windows 版（v12.4 · 2026-12-27）
 
-- 前往本仓库的 **Releases** 页面，下载 `RgbTd_v12_win64_2026-12-26.zip`（约 35.22 MB）。
-- 解压后双击 `RgbTd.exe` 即可运行，无需安装。
-- 当前版本为 Windows x64，未加密；欢迎通过 Issues 反馈问题与建议。
+- 在本仓库根目录下载 **`RgbTd_v12.4_win64_2026-12-27.7z`**（约 24.65 MB，Windows x64）。文件小于 GitHub 25 MB 单文件上限，网页直接可下。
+- 用 7-Zip / WinRAR / Bandizip 等解压后双击 `RgbTd.exe` 即可运行，无需安装（系统要求：Windows 10/11 x64，支持 DirectX 11 的显卡）。
+- 当前版本为 Windows x64，**未加密**——欢迎在 Issues 里提建议、报 Bug。
+
+## v12.4 更新要点
+
+- **帧率优化**：敌人图标 + 血条改为单网格绘制（零 GC 分配）、背景 / 塔 / 敌人分画布、特效与浮字对象池、UI 文本缓存、塔选敌改平方距离判定；180 怪以上不再掉帧。
+- **700+ 怪潮压测**（1080p、96 座三级塔、i5-12400 + Intel UHD 730）：约 190 怪 6.1 ms/帧（165 fps）、700 怪 9.4 ms/帧（107 fps）、800 怪 10.8 ms/帧（92 fps）。
+- **地图个性化重制**：六大战区各有地形主题——多边群岛、漩涡湖（湖心 2×2 可建岛）、南境群岛链、峡湾与山岭。
+- **地形语义化**：金矿只出现在 12 处产算力的「算力矿脉」特殊点，紫矿石只出现在 6 处紫色特殊点（脉冲线圈）；其余的山、海、碎石都是不可建造的纯地形，不再是装饰。
+- **Bug 修复**：升级卡片图标错位；右上角弯道怪物斜穿地块。
+- **镜头与可交互范围**：`V` 全图适配自动避开左侧塔栏与上下 HUD；塔栏与边缘留白加大，不再挡住可交互地块，可移动 / 缩放范围更大；滚轮与 `[ ]` 保持光标锚点的平滑缩放。
+
+完整说明见 [`RELEASE_NOTES.md`](RELEASE_NOTES.md)。
 
 ## 主要特性
 
@@ -18,7 +29,7 @@
 - **22 个关卡**：战役 + 训练关 `00` + 主线 `01–20`，节点式选关，可自选难度与携带配置。
 - **19 座防御塔**：14 座 1×1 + 5 座 2×2，含算力矿机与 2×2 算力农场。
 - **主塔升级**：Lv1–Lv4，科技等级决定可建防御塔；Lv4 可选装甲核心 / 增幅核心分支。
-- **7 类 54 处特殊地块**：六大战区整齐排布，每区含算力泉与算力矿脉。
+- **7 类 54 处特殊地块**：六大主题战区排布，每区含算力泉与算力矿脉，全部使用纯图形符号。
 - **三语界面**：简体中文 / English / 日本語，可随时切换。
 - **额外系统**：基础升级（熟练度 / 电量）、特殊技能、滤镜大招、辅助工具等。
 
@@ -30,7 +41,7 @@
 | 数字键 1–9、0、- | 选择底部可建防御塔 |
 | Q / D / S | 升级 / 降级 / 出售选中的防御塔或主塔 |
 | Tab / Space | 切换速度 / 暂停 |
-| `[ ]` / 鼠标滚轮 | 平滑缩小 / 放大镜头 |
+| `[ ]` / 鼠标滚轮 | 平滑缩小 / 放大镜头（保持光标下方地图锚点） |
 | H / V | 聚焦主塔 / 全图适配 |
 | 鼠标右键拖拽 / WASD | 平移镜头 |
 | Z / X / C | 滤镜大招 |
@@ -39,16 +50,23 @@
 
 ## 截图
 
-| English | 日本語 | 中文 |
-|---|---|---|
-| ![English level select](screenshots/v12_02_level_select_en.png) | ![日本語 レベル選択](screenshots/v12_03_level_select_ja.png) | ![中文选关](screenshots/v12_01_level_select_zh.png) |
-| ![English battle](screenshots/v12_09_battle_main_en.png) | ![日本語 バトル](screenshots/v12_10_battle_main_ja.png) | ![中文战斗](screenshots/v12_08_battle_main_zh.png) |
+| English | 日本語 |
+|---|---|
+| ![English level select](screenshots/v12_02_level_select_en.png) | ![日本語 レベル選択](screenshots/v12_03_level_select_ja.png) |
+
+| 中文战斗 | English battle |
+|---|---|
+| ![中文战斗](screenshots/v12_08_battle_main_zh.png) | ![English battle](screenshots/v12_09_battle_main_en.png) |
+
+全图地形总览（v12.4 新地形：山脉、群岛、漩涡湖与金矿 / 紫晶特殊点）：
+
+![地形总览](screenshots/v12_15_terrain_overview.png)
 
 ## 文件校验
 
-`RgbTd_v12_win64_2026-12-26.zip`
+`RgbTd_v12.4_win64_2026-12-27.7z`（25,846,937 字节）
 
-SHA-256: `043609FF1682101D5BE409B7C965D79BC4D7649973141492E4D490C0299608EA`
+SHA-256: `EBB8C4A144751D9D4A9FD1C1036FA859493A8165CA1F26D1241F479E4C41BCD4`
 
 ## Feedback / 反馈
 
